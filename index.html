@@ -800,6 +800,15 @@ nav.scrolled{background:rgba(243,240,233,.97);border-bottom-color:var(--editoria
   .editorial-service{transition:none}
 }
 
+
+/* Correção de contraste da seção manifesto no tema claro */
+.manifesto{background:var(--editorial-paper);border-top-color:var(--editorial-line)}
+.manifesto::before{background:linear-gradient(90deg,transparent,var(--editorial-gold),transparent)}
+.manifesto .eyebrow{color:var(--editorial-gold)}
+.manifesto blockquote{color:var(--editorial-ink)}
+.manifesto blockquote::before,.manifesto blockquote::after{color:var(--editorial-gold)}
+.manifesto p{color:var(--editorial-muted)}
+
 </style>
 </head>
 <body>
