@@ -676,6 +676,130 @@ footer p{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:va
 /* ---------- UTILITIES ---------- */
 .text-center{text-align:center}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ===== REDESIGN EDITORIAL · PAULEANDERSON ===== */
+:root{
+  --editorial-paper:#F3F0E9;
+  --editorial-white:#FBFAF7;
+  --editorial-ink:#302D28;
+  --editorial-muted:#777168;
+  --editorial-gold:#A88D66;
+  --editorial-line:#DCD6CB;
+}
+body{background:var(--editorial-paper);color:var(--editorial-ink)}
+nav{
+  background:rgba(243,240,233,.96);
+  border-bottom:1px solid rgba(168,141,102,.22);
+  backdrop-filter:blur(18px) saturate(130%);
+}
+nav.scrolled{background:rgba(243,240,233,.97);border-bottom-color:var(--editorial-line);box-shadow:0 8px 30px rgba(48,45,40,.06)}
+.brand-mono{border-color:var(--editorial-gold);color:var(--editorial-gold)}
+.brand-name{color:var(--editorial-ink)}
+.brand-name small{color:#8A8175}
+.nav-links a{color:var(--editorial-ink)}
+.nav-cta{border-color:var(--editorial-gold);color:var(--editorial-ink)}
+.nav-cta:hover{background:var(--editorial-gold);color:#fff!important}
+.nav-toggle span{background:var(--editorial-ink)}
+@media(max-width:860px){
+  .nav-links{background:var(--editorial-paper);border-left:1px solid var(--editorial-line)}
+}
+.hero.hero-editorial{
+  min-height:100svh;height:auto;padding:118px 0 54px;
+  background:var(--editorial-paper);color:var(--editorial-ink);
+  overflow:hidden;isolation:isolate;
+}
+.hero.hero-editorial::before,.hero.hero-editorial::after{display:none}
+.hero-editorial .hero-inner{
+  width:100%;max-width:1320px;margin:0 auto;padding:0 42px;
+  display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+  gap:clamp(34px,5.5vw,84px);align-items:center;text-align:left;
+}
+.hero-editorial .editorial-copy{min-width:0}
+.hero-editorial .hero-eyebrow{
+  color:var(--editorial-gold);font-size:.62rem;letter-spacing:.3em;
+  margin:0 0 25px;
+}
+.hero-editorial .hero-eyebrow::after{display:none}
+.hero-editorial h1{
+  max-width:620px;color:var(--editorial-ink);font-style:normal;
+  font-weight:300;font-size:clamp(3.2rem,5.4vw,5.8rem);
+  line-height:.98;letter-spacing:-.035em;text-shadow:none;
+}
+.hero-editorial h1 em{font-style:italic;color:var(--editorial-gold)}
+.hero-editorial .hero-sub{
+  max-width:490px;margin:22px 0 30px;color:var(--editorial-muted);
+  font-size:.98rem;line-height:1.8;
+}
+.editorial-list-head{
+  display:flex;align-items:center;gap:16px;margin:26px 0 8px;
+  color:var(--editorial-gold);font-size:.57rem;letter-spacing:.27em;
+  text-transform:uppercase;font-weight:500;
+}
+.editorial-list-head::after{content:"";height:1px;flex:1;background:var(--editorial-line)}
+.editorial-services{border-top:1px solid var(--editorial-line)}
+.editorial-service{
+  display:grid;grid-template-columns:32px minmax(0,1fr) 20px;
+  align-items:center;gap:12px;padding:12px 0;
+  border-bottom:1px solid var(--editorial-line);
+  color:var(--editorial-ink);transition:padding var(--transition-fast),color var(--transition-fast);
+}
+.editorial-service:hover{padding-left:7px;color:var(--editorial-gold)}
+.editorial-service .service-no{font-family:var(--serif);font-size:.9rem;color:var(--editorial-gold)}
+.editorial-service .service-name{font-family:var(--serif);font-size:clamp(1.08rem,1.5vw,1.34rem);line-height:1.15}
+.editorial-service .service-detail{
+  display:block;margin-top:4px;font-family:var(--sans);font-size:.55rem;
+  letter-spacing:.12em;text-transform:uppercase;color:#8A8378;
+}
+.editorial-service .service-arrow{font-size:1.05rem;color:var(--editorial-gold);text-align:right}
+.hero-editorial .hero-actions{justify-content:flex-start;gap:12px;margin-top:27px}
+.hero-editorial .btn{padding:13px 23px;font-size:.62rem;letter-spacing:.13em}
+.hero-editorial .btn-solid{background:var(--editorial-ink);color:var(--editorial-white)}
+.hero-editorial .btn-solid:hover{background:var(--editorial-gold);color:#fff}
+.hero-editorial .btn-ghost{color:var(--editorial-ink);border-color:var(--editorial-line)}
+.hero-editorial .btn-ghost:hover{border-color:var(--editorial-gold);color:var(--editorial-gold);background:transparent}
+.editorial-proof{
+  display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;
+  color:#8A8378;font-size:.56rem;letter-spacing:.13em;text-transform:uppercase;
+}
+.editorial-proof span+span{border-left:1px solid var(--editorial-line);padding-left:18px}
+.editorial-visual{position:relative;margin:0;min-width:0}
+.editorial-visual::before{
+  content:"";position:absolute;top:-13px;right:-13px;width:42%;height:42%;
+  border-top:1px solid var(--editorial-gold);border-right:1px solid var(--editorial-gold);
+  pointer-events:none;z-index:2;
+}
+.editorial-visual img{
+  width:100%;height:min(72svh,760px);min-height:510px;object-fit:cover;
+  object-position:center 35%;display:block;
+}
+.editorial-visual figcaption{
+  display:flex;justify-content:space-between;gap:16px;padding:13px 0 0;
+  color:#8A8378;font-size:.55rem;letter-spacing:.19em;text-transform:uppercase;
+}
+.hero-editorial .strip{display:none}
+@media(max-width:980px){
+  .hero.hero-editorial{padding-top:112px}
+  .hero-editorial .hero-inner{grid-template-columns:1fr 1fr;padding:0 28px;gap:30px}
+  .hero-editorial h1{font-size:clamp(2.8rem,5.4vw,4.6rem)}
+  .editorial-visual img{min-height:450px;height:62svh}
+}
+@media(max-width:720px){
+  .hero.hero-editorial{padding:104px 0 42px}
+  .hero-editorial .hero-inner{grid-template-columns:1fr;padding:0 20px;gap:32px}
+  .hero-editorial h1{font-size:clamp(3rem,13vw,4.5rem);max-width:560px}
+  .hero-editorial .hero-sub{font-size:.92rem;margin:18px 0 22px}
+  .editorial-service{padding:13px 0}
+  .editorial-service .service-name{font-size:1.12rem}
+  .hero-editorial .hero-actions{margin-top:24px}
+  .editorial-visual{grid-row:2}
+  .editorial-visual img{height:68vw;min-height:300px;max-height:480px}
+  .editorial-visual::before{top:-8px;right:-8px}
+  .editorial-proof{margin-top:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .editorial-service{transition:none}
+}
+
 </style>
 </head>
 <body>
@@ -702,22 +826,33 @@ footer p{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:va
   </div>
 </nav>
 
-<header class="hero" id="topo">
+<header class="hero hero-editorial" id="topo">
   <div class="hero-inner">
-    <p class="hero-eyebrow">Pauleanderson Dr. Filmes · Manaus, Amazonas</p>
-    <h1>Como transformar um momento em algo que continua existindo?</h1>
-    <p class="hero-sub">Há 23 anos faço essa pergunta de diferentes maneiras. A resposta são filmes documentais para famílias e empresas — a forma de voltar para aquele dia, daqui a 10, 20, 30 anos.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid" href="#filmes">Ver os filmes</a>
-      <a class="btn btn-ghost" href="monte.html">Montar meu orçamento</a>
+    <div class="editorial-copy">
+      <p class="hero-eyebrow">Pauleanderson · Fotografia & Cinema · Manaus</p>
+      <h1>Histórias que merecem <em>permanecer.</em></h1>
+      <p class="hero-sub">Fotografia documental e cinema para pessoas, famílias e marcas. Um olhar sensível para transformar momentos reais em memórias que atravessam o tempo.</p>
+      <div class="editorial-list-head">Nosso universo <span>01 — 06</span></div>
+      <div class="editorial-services" aria-label="Especialidades">
+        <a class="editorial-service" href="#filmes"><span class="service-no">01</span><span class="service-name">Produção documental em parto<span class="service-detail">Gestação · Primeiros dias · 1 aninho</span></span><span class="service-arrow">↗</span></a>
+        <a class="editorial-service" href="#filmes"><span class="service-no">02</span><span class="service-name">15 anos</span><span class="service-arrow">↗</span></a>
+        <a class="editorial-service" href="#filmes"><span class="service-no">03</span><span class="service-name">Formatura</span><span class="service-arrow">↗</span></a>
+        <a class="editorial-service" href="#filmes"><span class="service-no">04</span><span class="service-name">Casamento</span><span class="service-arrow">↗</span></a>
+        <a class="editorial-service" href="#filmes"><span class="service-no">05</span><span class="service-name">Eventos empresariais</span><span class="service-arrow">↗</span></a>
+        <a class="editorial-service" href="#filmes"><span class="service-no">06</span><span class="service-name">Publicidade & Marketing</span><span class="service-arrow">↗</span></a>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#filmes">Explorar portfólio</a>
+        <a class="btn btn-ghost" href="monte.html">Solicitar orçamento</a>
+      </div>
+      <p class="editorial-proof"><span>23 anos de imagem</span><span>Manaus · Amazonas</span></p>
     </div>
-    <p class="hero-cred"><span>23 anos de imagem · Ex-Record TV e A Crítica</span><span>Mais de 1.000 clientes atendidos</span></p>
+    <figure class="editorial-visual">
+      <img src="assets/media/img/noiva-candeias.webp" alt="Registro cinematográfico de uma noiva em um ambiente de celebração" fetchpriority="high">
+      <figcaption><span>Fotografia documental · Cinema autoral</span><span>PAULEANDERSON / 2026</span></figcaption>
+    </figure>
   </div>
-  <div class="strip" aria-hidden="true">
-    <div class="strip-perf"></div>
-    <div class="strip-view"><div class="strip-track" id="strip"></div></div>
-    <div class="strip-perf"></div>
-  </div>
+  <div class="strip" aria-hidden="true"><div class="strip-perf"></div><div class="strip-view"><div class="strip-track" id="strip"></div></div><div class="strip-perf"></div></div>
 </header>
 
 <main id="main">
